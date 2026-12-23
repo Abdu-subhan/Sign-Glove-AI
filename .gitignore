@@ -1,0 +1,17 @@
+# environments and packages
+venv/
+.venv/
+node_modules/
+__pycache__/
+
+# data and models
+data/
+models/
+*.h5
+*.pt
+*.pkl
+*.zip
+*.csv
+
+# secrets
+.env

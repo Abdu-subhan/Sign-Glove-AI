@@ -1,0 +1,11 @@
+{
+  "HELLO": { "text_en": "Hello", "text_ml": "നമസ്കാരം" },
+  "GOOD": { "text_en": "Good", "text_ml": "നല്ലത്" },
+  "GOODBYE": { "text_en": "Goodbye", "text_ml": "വിട" },
+  "FINE": { "text_en": "I am fine", "text_ml": "എനിക്ക് സുഖമാണ്" },
+  "PLEASE": { "text_en": "Please", "text_ml": "ദയവായി" },
+  "SORRY": { "text_en": "Sorry", "text_ml": "ക്ഷമിക്കണം" },
+  "THANKYOU": { "text_en": "Thank you", "text_ml": "നന്ദി" },
+  "YES": { "text_en": "Yes", "text_ml": "അതെ" },
+  "NO": { "text_en": "No", "text_ml": "അല്ല" }
+}
