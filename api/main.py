@@ -110,3 +110,9 @@ def predict(payload: SensorPayload):
         text_ml=entry.get("text_ml", best_label),
         top_3=top_3,
     )
+
+from fastapi import FastAPI
+from api.calibration import router as calibration_router
+
+app = FastAPI(title="Sign-Glove-AI API")
+app.include_router(calibration_router)
